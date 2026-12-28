@@ -1,5 +1,5 @@
 # chap_mstl_arima Dockerfile
-FROM ghcr.io/dhis2-chap/chapkit-py:sha-ff9690f@sha256:cd720f7a2f270d3ae4e0c14e293515600219db8e69b6eece3c034244bfa01c7d
+FROM ghcr.io/dhis2-chap/chapkit-py:sha-ff9690f@sha256:d024f881463792407fbc02d7d29353fd32c4370e932254c45c2c5bfc4678afe8
 
 # Build steps run as root; the service itself runs as the unprivileged `chapkit`
 # user (the switch happens right before CMD). Same posture as chap-core's own
